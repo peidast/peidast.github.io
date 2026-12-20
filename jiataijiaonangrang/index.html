@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>假胎胶囊恋孕产子_模拟孕产体验胶囊_恋孕产子孕期模拟品牌</title>
+<meta name="description" content="假胎胶囊恋孕产子官方站：提供模拟孕肚、胎动感知与产子体验的创意道具与课程，解析恋孕产子社群心得、使用安全要点与场景玩法。">
+<meta name="keywords" content="假胎胶囊,恋孕产子,模拟孕肚,孕期体验,创意道具">
+<link rel="canonical" href="https://www.yuntai-fetal.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "假胎胶囊",
+  "alternateName": ["假胎胶囊恋孕产子", "假胎胶囊体验馆"],
+  "description": "假胎胶囊为恋孕产子主题的模拟孕产体验品牌，提供模拟孕肚胶囊、胎动感知模块与配套课程。",
+  "url": "https://www.yuntai-fetal.example/",
+  "foundingDate": "2019-05-20",
+  "areaServed": "中国",
+  "sameAs": ["https://www.yuntai-fetal.example/about"],
+  "offers": {
+    "@type": "Offer",
+    "name": "假胎胶囊体验课程",
+    "priceCurrency": "CNY",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#4a5f9e;
+  --primary-deep:#2f3d6b;
+  --accent:#d9738a;
+  --accent-soft:#f7dfe5;
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --ink:#1f2433;
+  --ink-soft:#5a6178;
+  --line:#e2e7f2;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(47,61,107,.10);
+  --shadow-hover:0 14px 38px rgba(47,61,107,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);outline:none;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--primary-deep);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8ea3e0,#4a5f9e 62%,#2f3d6b);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.55);
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:700;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;transition:.22s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#eef1fa;color:var(--primary-deep);}
+.site-nav a.active{background:var(--primary);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef1fa 0%,#f7eef2 55%,#e9eefb 100%);
+  padding:4.5rem 0 3.5rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:34vw;height:34vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,115,138,.22),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;margin:0 0 1rem;color:var(--primary-deep);letter-spacing:.01em;}
+.hero h1 span{color:var(--accent);}
+.hero .lead{font-size:1.05rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn-ghost{background:#fff;color:var(--primary-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);transform:translateY(-2px);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(1.2deg);}
+.hero-figure:hover{transform:rotate(0deg);transition:.4s;}
+.hero-badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.badge{
+  font-size:.8rem;padding:.28rem .8rem;border-radius:999px;background:#fff;color:var(--primary-deep);
+  border:1px solid var(--line);font-weight:600;
+}
+
+/* section common */
+.section{padding:4rem 0;}
+.section-alt{background:var(--surface);}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--primary-deep);margin:0 0 .7rem;
+  letter-spacing:.01em;
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:.25s;box-shadow:0 2px 8px rgba(47,61,107,.05);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cfd8ee;}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--primary-deep);}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+.card-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.9rem;
+}
+
+/* product grid */
+.product-card{display:flex;flex-direction:column;padding:0;overflow:hidden;}
+.product-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eef1fa;}
+.product-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+.product-card:hover .thumb img{transform:scale(1.05);}
+.product-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.product-body h3{margin:0;font-size:1.05rem;}
+.product-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.2rem;}
+.tag{font-size:.76rem;padding:.18rem .6rem;border-radius:999px;background:#eef1fa;color:var(--primary-deep);font-weight:600;}
+.price{font-weight:800;color:var(--accent);font-size:1.05rem;margin-top:auto;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-deep);}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.search-input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;
+  min-width:12rem;font-family:inherit;color:var(--ink);
+}
+.search-input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(74,95,158,.14);}
+.no-result{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:var(--surface);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem 1.3rem;position:relative;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--accent);opacity:.75;
+}
+.step h3{font-size:1.02rem;margin:.3rem 0 .5rem;color:var(--primary-deep);}
+.step p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* story / article list */
+.article{
+  display:flex;flex-direction:column;gap:.7rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.25s;
+}
+.article:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.article h3{margin:0;font-size:1.08rem;color:var(--primary-deep);line-height:1.5;}
+.article .meta{font-size:.82rem;color:var(--ink-soft);}
+.article p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.article-actions{display:flex;gap:.6rem;margin-top:.4rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-deep);}
+.mini-btn.liked{background:#ffeef2;border-color:var(--accent);color:#c04a68;font-weight:700;}
+.mini-btn.saved{background:#eef1fa;border-color:var(--primary);color:var(--primary-deep);font-weight:700;}
+
+/* testimonials */
+.testimonial{
+  background:var(--bg);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+}
+.testimonial blockquote{margin:0 0 .9rem;color:var(--ink);font-size:.97rem;}
+.testimonial cite{font-style:normal;color:var(--primary-deep);font-weight:700;font-size:.9rem;}
+.testimonial .role{display:block;color:var(--ink-soft);font-size:.82rem;font-weight:500;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stat{background:linear-gradient(160deg,#fff,#eef1fa);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1rem;}
+.stat strong{display:block;font-size:1.9rem;color:var(--primary-deep);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden;}
+.faq-question{
+  width:100%;background:none;border:0;text-align:left;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:700;color:var(--primary-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;transition:.2s;
+}
+.faq-question:hover{background:#f7f9fe;}
+.faq-question::after{content:"＋";color:var(--accent);font-weight:800;}
+.faq-item.open .faq-question::after{content:"－";}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;}
+.faq-item.open .faq-answer{padding:0 1.3rem 1.2rem;}
+.faq-answer p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* video callout */
+.callout{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary));
+  color:#fff;border-radius:24px;padding:2.5rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;overflow:hidden;
+}
+.callout h2{color:#fff;margin:0 0 .8rem;font-size:clamp(1.4rem,2.6vw,2rem);}
+.callout p{margin:0 0 1.4rem;color:#dfe5f7;}
+.callout .btn-primary{background:var(--accent);}
+.callout .btn-primary:hover{background:#c05a74;}
+.callout-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--primary-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-deep);transform:translateY(-3px);}
+
+/* footer */
+.site-footer{background:#1f2433;color:#c9cfe2;padding:3.2rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#a9b1c8;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.5rem;}
+.site-footer a{color:#c9cfe2;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid #333a4f;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8a92ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .callout{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.8rem 0;
+    box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;padding:0 4%;}
+  .site-nav a{padding:.7rem .8rem;border-radius:10px;}
+  .hero{padding:3rem 0 2.4rem;}
+  .section{padding:3rem 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .callout{padding:1.8rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-bar{gap:.5rem;}
+  .search-input{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="假胎胶囊 首页">
+      <span class="logo-mark" aria-hidden="true">胎</span>
+      <span>假胎胶囊</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#products">体验胶囊</a></li>
+        <li><a href="#process">使用流程</a></li>
+        <li><a href="#stories">恋孕产子日记</a></li>
+        <li><a href="#safety">安全说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">模拟孕产体验 · 创意道具</span>
+        <h1>假胎胶囊，让<span>恋孕产子</span>的想象有真实重量</h1>
+        <p class="lead">假胎胶囊是一套面向恋孕产子主题爱好者的模拟孕产体验系统。它用可控的腹部曲线、节律胎动模块和产子情景课程，把想象中的孕期阶段变得可感知、可记录、可分享。无论是一次周末体验，还是长期陪伴式练习，假胎胶囊都希望以克制的设计语言，还原身体在这段时间里缓慢发生的变化。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看体验胶囊</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">胎动节律模拟</span>
+          <span class="badge">腹部曲线渐进</span>
+          <span class="badge">产子情景课程</span>
+          <span class="badge">双人共玩模式</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516199423554-38d5d7d2b6f0?auto=format&fit=crop&w=900&q=70" alt="假胎胶囊体验场景中，参与者佩戴模拟孕肚胶囊感受胎动节律" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2>假胎胶囊为什么会出现</h2>
+        <p>假胎胶囊诞生于 2019 年，最初只是几位设计师与孕期体验爱好者在讨论“如果身体的变化可以被温和地预演”。七年来，我们围绕恋孕产子这一小众但稳定的兴趣需求，持续打磨腹部模拟装置与配套课程，把安全、可控、可拆卸放在每一项设计之前。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">腹</div>
+          <h3>渐进式腹部曲线</h3>
+          <p>胶囊主体采用可分体填充结构，从早期轻微隆起、到中后期明显孕肚，可按阶段替换内芯。腹部曲线贴合腰腹轮廓，佩戴后动作自然，适合在恋孕产子主题聚会与影像记录中使用。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">动</div>
+          <h3>可编程胎动节律</h3>
+          <p>内置低频震动模块模拟胎动，支持三档强度与四种节律模式。假胎胶囊体验中最受关注的是胎动感知，它让恋孕产子的想象从视觉延伸到触觉，也为产子情景课程提供真实反馈。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">课</div>
+          <h3>产子情景课程</h3>
+          <p>配套课程以呼吸节奏、体位调整和情绪陪伴为主线，帮助参与者理解产子过程中的身体信号。课程不涉及医疗建议，定位为情景模拟与情绪体验，适合双人或小组共同完成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产品与体验</span>
+        <h2>选择一款适合你的假胎胶囊</h2>
+        <p>不同阶段的恋孕产子体验需求并不相同。我们按照使用场景与参与人数，把假胎胶囊系列分为入门、进阶与双人共玩三个方向，可以按标签筛选，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="入门">入门</button>
+        <button class="chip" type="button" data-filter="进阶">进阶</button>
+        <button class="chip" type="button" data-filter="双人">双人共玩</button>
+        <button class="chip" type="button" data-filter="课程">课程套装</button>
+        <label class="sr-only" for="productSearch">搜索体验胶囊</label>
+        <input class="search-input" id="productSearch" type="search" placeholder="搜索：胎动、孕肚、课程…" autocomplete="off">
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="card product-card" data-tags="入门 基础">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=70" alt="假胎胶囊入门款模拟孕肚胶囊及可替换内芯" loading="lazy" width="600" height="380">
+          </div>
+          <div class="product-body">
+            <h3>初孕 · 入门款胶囊</h3>
+            <p>面向首次接触恋孕产子的参与者，提供早期至中期腹部隆起与两档胎动节律，佩戴轻便，适合单人短时体验。</p>
+            <div class="tag-row"><span class="tag">入门</span><span class="tag">轻量</span></div>
+            <span class="price">体验价 ¥ 399</span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="进阶 胎动">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=600&q=70" alt="假胎胶囊进阶款的腹部曲线内芯与胎动模块特写" loading="lazy" width="600" height="380">
+          </div>
+          <div class="product-body">
+            <h3>胎动节律 · 进阶款</h3>
+            <p>完整覆盖三档胎动强度与四种节律模式，腹部曲线可分三阶段替换，适合恋孕产子主题影像记录与长期练习。</p>
+            <div class="tag-row"><span class="tag">进阶</span><span class="tag">节律</span></div>
+            <span class="price">体验价 ¥ 699</span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="双人 共玩">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=600&q=70" alt="两位参与者在假胎胶囊双人共玩模式下进行陪伴体验" loading="lazy" width="600" height="380">
+          </div>
+          <div class="product-body">
+            <h3>双人共玩 · 陪伴套装</h3>
+            <p>包含一对同步控制器，一人佩戴胶囊、一人负责节律调节与情绪陪伴，把恋孕产子的互动感放在体验中心。</p>
+            <div class="tag-row"><span class="tag">双人</span><span class="tag">互动</span></div>
+            <span class="price">体验价 ¥ 999</span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="课程 套装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=600&q=70" alt="产子情景课程的呼吸练习与假胎胶囊配套教材" loading="lazy" width="600" height="380">
+          </div>
+          <div class="product-body">
+            <h3>产子情景 · 课程套装</h3>
+            <p>进阶胶囊搭配四节情景课程，涵盖呼吸节奏、体位调整、情绪陪伴与复盘记录，帮助系统理解产子模拟流程。</p>
+            <div class="tag-row"><span class="tag">课程</span><span class="tag">系统</span></div>
+            <span class="price">体验价 ¥ 1,299</span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="入门 胎动">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70" alt="参与者佩戴假胎胶囊进行胎动感知练习" loading="lazy" width="600" height="380">
+          </div>
+          <div class="product-body">
+            <h3>感知练习 · 短课包</h3>
+            <p>单次九十分钟的引导式体验，重点在胎动感知与呼吸配对，适合想先了解恋孕产子体验节奏的新参与者。</p>
+            <div class="tag-row"><span class="tag">入门</span><span class="tag">短课</span></div>
+            <span class="price">体验价 ¥ 259</span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="进阶 双人 课程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=70" alt="假胎胶囊完整产子模拟流程中的阶段记录卡片" loading="lazy" width="600" height="380">
+          </div>
+          <div class="product-body">
+            <h3>全周期 · 完整模拟</h3>
+            <p>从早期隆起到产子情景的一整套流程，含阶段记录卡与双人共玩控制器，适合深度恋孕产子玩家长期使用。</p>
+            <div class="tag-row"><span class="tag">进阶</span><span class="tag">双人</span><span class="tag">课程</span></div>
+            <span class="price">体验价 ¥ 1,599</span>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的体验胶囊，试试“胎动”“课程”或“双人”等其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section section-alt" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用流程</span>
+        <h2>一次完整的假胎胶囊体验如何展开</h2>
+        <p>我们把恋孕产子的体验拆成四个可控阶段，每个阶段都有明确的时长与记录方式，参与者可以自由决定是否进入下一阶段，也可以随时暂停并取下胶囊主体。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>佩戴与贴合</h3>
+          <p>根据腰围选择绑带尺寸，将胶囊主体固定于腹部。工作人员会确认贴合度与呼吸舒适度，确保长时间佩戴不产生压迫感。</p>
+        </article>
+        <article class="step">
+          <h3>曲线阶段设定</h3>
+          <p>按本次体验目标替换内芯，从轻微隆起逐步过渡到明显孕肚。每次调整后预留三分钟适应时间，让身体习惯新的重心。</p>
+        </article>
+        <article class="step">
+          <h3>胎动节律配对</h3>
+          <p>选择节律模式与强度，配合呼吸练习。双人共玩模式下，由陪伴者负责节律调节，参与者专注于胎动位置的感知与描述。</p>
+        </article>
+        <article class="step">
+          <h3>产子情景与复盘</h3>
+          <p>进入产子情景模拟，完成后填写阶段记录卡，复述身体感受与情绪变化。复盘是恋孕产子体验中不可缺少的收尾环节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">恋孕产子日记</span>
+        <h2>来自体验者的记录与心得</h2>
+        <p>下面这些记录来自长期参与假胎胶囊体验的社群成员，涉及胎动感知、阶段陪护与产子情景理解。你可以为喜欢的日记点赞或收藏，方便之后回看。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="article" data-id="a1">
+          <span class="meta">2026 年 11 月 · 胎动感知</span>
+          <h3>第一次在假胎胶囊里分清胎动左右侧</h3>
+          <p>以前只在影像里看到胎动，真正佩戴之后才意识到节律是有方位的。假胎胶囊的震动模块从左下腹缓慢移动到右上腹，那种迟来的回应感，让恋孕产子的想象第一次有了坐标。我用了两节课才学会区分节律切换，但值得。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" data-count="46">♡ 点赞 <span class="like-count">46</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-id="a2">
+          <span class="meta">2026 年 10 月 · 双人共玩</span>
+          <h3>陪伴者比我想象中更重要</h3>
+          <p>双人套装的核心不是控制器，而是节奏默契。当陪伴者把胎动强度调低、把间隔拉长时，我反而更容易注意到自己的呼吸。假胎胶囊把这层关系做成了可操作的功能，恋孕产子体验也因此从单人想象变成了双向交流。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" data-count="38">♡ 点赞 <span class="like-count">38</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-id="a3">
+          <span class="meta">2026 年 9 月 · 产子情景</span>
+          <h3>产子情景课后的复盘比过程更难忘</h3>
+          <p>课程里最打动我的不是模拟本身，而是结束后的那十五分钟复盘。写下“我在哪个阶段最紧张”，再对照呼吸记录，才发现自己对产子的恐惧其实来自对失控的担心。假胎胶囊提供的记录卡帮了大忙。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" data-count="57">♡ 点赞 <span class="like-count">57</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-id="a4">
+          <span class="meta">2026 年 8 月 · 社群活动</span>
+          <h3>把恋孕产子主题聚会办成了一次安全练习</h3>
+          <p>我们组织了十二人的小型活动，按三组轮换体验假胎胶囊。事先明确了三件事：随时可以摘下、不以强度论高低、结束后集体复盘。活动结束时有人续订了课程套装，也有人只是安静地坐着，这些都很自然。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" data-count="29">♡ 点赞 <span class="like-count">29</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section class="section section-alt" id="safety">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">安全说明</span>
+        <h2>假胎胶囊的安全边界与使用建议</h2>
+        <p>假胎胶囊是创意道具与情景体验产品，不承担任何医疗功能，也不能替代真实孕期检查或专业指导。以下边界请在使用前逐一确认。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>佩戴时长与强度</h3>
+          <p>单次连续佩戴建议不超过九十分钟，胎动强度以中等档为宜。若出现腹部不适、呼吸急促或皮肤压迫感，请立即取下并休息。恋孕产子体验讲求循序渐进，不必追求长时间高强度。</p>
+        </article>
+        <article class="card">
+          <h3>人群与禁忌</h3>
+          <p>未成年人需在监护人陪同下参与。有腹部手术史、心肺基础疾病、皮肤过敏或正在接受相关治疗者，请先咨询专业意见。假胎胶囊不适用于任何医疗模拟场景。</p>
+        </article>
+        <article class="card">
+          <h3>清洁与保养</h3>
+          <p>胶囊主体可用中性清洁剂擦拭，绑带单独清洗晾干，内芯不可浸泡。胎动模块避免受潮，长期不使用时取出电池，存放于阴凉干燥处。</p>
+        </article>
+        <article class="card">
+          <h3>隐私与记录</h3>
+          <p>假胎胶囊体验过程中可能涉及影像记录。任何拍摄与分享都应获得所有参与者同意。我们也建议在恋孕产子兴趣社群中保持尊重，不公开他人未授权的体验内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS + TESTIMONIALS -->
+  <section class="section" id="community">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">社群数据</span>
+        <h2>假胎胶囊体验者与课程反馈</h2>
+        <p>数据统计截至 2026 年 12 月，来源于假胎胶囊线下体验中心与线上社群的阶段性汇总，用于呈现恋孕产子主题体验的参与结构。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>7 年</strong><span>持续打磨体验产品</span></div>
+        <div class="stat"><strong>1.8 万</strong><span>累计体验人次</span></div>
+        <div class="stat"><strong>92%</strong><span>课程完成率</span></div>
+        <div class="stat"><strong>36 场</strong><span>年度线下主题活动</span></div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2rem;">
+        <blockquote class="testimonial">
+          <blockquote>“胎动节律的可调性是我最看重的部分，能按节奏快慢反复琢磨恋孕产子的感受，不会被固定模式限制住。”</blockquote>
+          <cite>林屿<span class="role">进阶款体验者 · 上海</span></cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <blockquote>“双人套装让假胎胶囊体验从个人爱好变成了共同话题，控制器交到对方手里的那一刻，信任感是真实的。”</blockquote>
+          <cite>阿澈<span class="role">双人共玩套装使用者 · 成都</span></cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <blockquote>“产子情景课的复盘设计很克制，没有夸张的表演，也没有医疗化的紧张感，很适合长期练习记录。”</blockquote>
+          <cite>苏见川<span class="role">课程套装学员 · 广州</span></cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALLOUT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="callout">
+        <div>
+          <h2>预约一次假胎胶囊体验</h2>
+          <p>我们提供单人体验、双人共玩与小组课程三种预约方式。到店后由体验顾问确认佩戴方案，全程可随时暂停。你也可以先通过在线方式了解细节，把恋孕产子的节奏留给自己决定。</p>
+          <a class="btn btn-primary" href="#products">返回查看体验胶囊</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button" style="margin-left:.6rem;">复制本页链接</button>
+        </div>
+        <figure class="callout-figure">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=70" alt="假胎胶囊体验中心内的预约接待区与体验设备展示" loading="lazy" width="700" height="470">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于假胎胶囊与恋孕产子的常见疑问</h2>
+        <p>以下问题整理自体验前的咨询与社群讨论，点击标题即可展开答案。若仍有疑问，可在预约时与体验顾问进一步沟通。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">假胎胶囊是什么？和真实孕期有关系吗？</button>
+          <div class="faq-answer"><p>假胎胶囊是一套用于模拟腹部曲线与胎动感知的创意道具与情景体验系统，服务于恋孕产子主题体验与影像记录。它与真实孕期没有医疗层面的关联，也不提供任何孕期检测或健康建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">佩戴假胎胶囊会影响正常活动吗？</button>
+          <div class="faq-answer"><p>胶囊主体重量经过控制，配合可调绑带可稳定贴合腹部。日常走动、坐下、坐姿呼吸练习均可正常进行。但不建议在佩戴状态下进行剧烈运动或长时间驾车，单次佩戴以九十分钟以内为宜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">胎动节律可以自己调整吗？</button>
+          <div class="faq-answer"><p>可以。进阶款与双人套装均提供三档强度与四种节律模式，通过控制器或机身按键即可切换。双人共玩模式下，节律调节由陪伴者完成，参与者专注感知与呼吸配合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">产子情景课程和恋孕产子体验是什么关系？</button>
+          <div class="faq-answer"><p>产子情景课程是假胎胶囊体验的收尾环节，通过呼吸节奏、体位调整与情绪陪伴，帮助参与者理解产子过程中的身体信号与情绪变化。课程定位为情景模拟，不涉及医疗操作与专业医疗指导。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">如何预约到店体验？</button>
+          <div class="faq-answer"><p>在页面下方选择对应体验胶囊后，进入预约流程填写时间与人数即可。体验顾问会在收到预约后确认佩戴方案、体验时长与注意事项。若计划改期，可在体验前 24 小时内调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">体验过程中有影像记录服务吗？</button>
+          <div class="faq-answer"><p>我们提供可选的影像记录服务，所有拍摄均需参与者明确同意，并可在体验结束后选择删除或仅自行保留。恋孕产子的记录属于个人隐私，我们不会将其用于任何未经授权的展示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>假胎胶囊</h3>
+        <p>面向恋孕产子主题的模拟孕产体验品牌，持续打磨腹部曲线、胎动节律与产子情景课程，让想象有可控的重量。</p>
+        <p>假胎胶囊为创意道具与情景体验产品，不提供医疗服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#products">体验胶囊</a></li>
+          <li><a href="#process">使用流程</a></li>
+          <li><a href="#stories">恋孕产子日记</a></li>
+          <li><a href="#safety">安全说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>体验相关</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">社群数据</a></li>
+          <li><a href="#contact">预约到店</a></li>
+          <li><a href="#about">品牌简介</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>预约热线：400-820-1929</li>
+          <li>体验中心：上海 · 成都 · 广州</li>
+          <li>工作时间：周二至周日 10:00–19:00</li>
+          <li>邮箱：hello@yuntai-fetal.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 假胎胶囊 · 保留所有权利</span>
+      <span>假胎胶囊 恋孕产子 模拟孕肚 胎动感知 产子情景课程</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var ok = false;
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).then(function(){ ok = true; }).catch(function(){});
+    }
+    if(!ok){
+      navigator.clipboard && navigator.clipboard.writeText(location.href).catch(function(){});
+      showToast('页面链接已复制，快去分享给同好');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .product-card');
+  var searchInput = document.getElementById('productSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKey = !keyword || text.indexOf(keyword) !== -1 || tags.toLowerCase().indexOf(keyword) !== -1;
+      var show = matchTag && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.setAttribute('data-count', n);
+        countEl.textContent = n;
+        btn.innerHTML = '♡ 点赞 <span class="like-count">' + n + '</span>';
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.setAttribute('data-count', n);
+        countEl.textContent = n;
+        btn.innerHTML = '♥ 已赞 <span class="like-count">' + n + '</span>';
+        showToast('感谢点赞，这篇记录获得 +' + n + ' 次共鸣');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，可在之后回看这篇恋孕产子日记');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-question');
+    var a = item.querySelector('.faq-answer');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-question').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-answer').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['hero','products','process','stories','safety','faq','contact'];
+  var navLinks = document.querySelectorAll('.site-nav a');
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = 'hero';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(link){
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
